@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro site com jS</title>
+    <style>
+        body{
+            background-color: rgb(28, 124, 207);
+            color: rgb(0, 0, 0);
+            font: normal 20pt "Arial", sans-serif;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>aprendendo JS</h1>
+    <p>Eu aprendi a usar o alert, prompt e confirm</p>  
+    <p>Eu aprendi a fazer váriaveis em JS e como colocar valores nelas</p>
+    <p>Eu aprendi a usar operadores matemáticos</p>
+
+</body>
+    <script>
+       alert("Olá, seja bem-vindo ao meu site!");
+       var nome = prompt("Qual é o seu nome?");
+         alert("Olá, " + nome + "! Prazer em te conhecer.");
+        var idade = prompt("Quantos anos você tem?");
+        alert("Você tem " + idade + " anos.");
+        confirm("Eu espero que você esteja gostando do meu deselvovimento aprendondo JS!");
+        alert("Eu irei volta com mais novidades em breve");
+    </script>
+</html>
